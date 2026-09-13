@@ -27,6 +27,12 @@ The preferences window has three pages: **General**, **Appearance**, and **About
 **Startup**
 - **Automatically check for updates** — checks for new versions in the background.
 
+**Time Zones**
+- **Add a time zone** — a searchable list of every IANA time zone id on your system. Added zones show up as a small block of live clocks between the agenda and the footer, sorted west-to-east by current UTC offset, and are also previewed in the New Event/Edit form next to whatever start time you pick.
+- **Home Timezone** — sets a reference point for a relative offset shown next to every zone above, e.g. `São Paulo 5:42 (-6h)`, so scheduling across zones doesn't need mental math. Pick it manually from the same zone list, or click **Detect my location** to set it automatically via GNOME's location service (requires **Settings → Privacy → Location Services** to be on). Leave unset to hide the offset labels entirely.
+
+  Detecting sets home to wherever you're *physically located right now* — correct only if you're actually at home when you click it. If you're traveling, pick your real home city from the list manually instead.
+
 **Other**
 - **Beep on the hour** — plays a sound at the start of every hour, with a speaker button to preview it.
 

@@ -21,6 +21,14 @@ If a setting still doesn't stick after that, it's worth checking for a newer ver
 
 Try toggling **Preferences → Panel Icon** options off and back on, or a Shell restart as above — icon text/style changes are usually applied live, but a stale render can occasionally stick around.
 
+### An event shows "Originally scheduled in <zone>" — what does that mean?
+
+Litsycal converts every event's time to your system's local timezone automatically, so the time shown in the calendar always matches your own clock. That note appears when an event's own timezone (e.g. a calendar invite from someone in another region) is different from yours, so you know the conversion happened rather than assuming the event was already scheduled in your zone.
+
+### "Detect my location" in Preferences isn't finding my timezone
+
+It uses GNOME's own location service (GeoClue2), gated by **Settings → Privacy → Location Services** — turn that on and try again. You can always skip detection and pick your home timezone manually from the same list instead.
+
 ### Where do I report a bug or request a feature?
 
 Open an issue on the [GitHub repository](https://github.com/mlkonrad/litsycal/issues).
