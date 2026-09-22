@@ -15,7 +15,7 @@ While the calendar popup is open, these keys work. Arrow keys and vi-style `h`/`
 | `Space` | Jump to today |
 | `#` | Show selected day's offset from today and day of year |
 | `Ctrl + J` / `Ctrl + K` | Add/remove a week row in the calendar |
-| `P` | Pin/unpin the calendar |
+| `P` | Pin the calendar open (unpinning is click-only — see below) |
 | `W` | Show/hide calendar week numbers |
 | `.` | Show/hide event locations in the agenda |
 | `Ctrl + ,` | Open Settings |
@@ -27,6 +27,8 @@ While the calendar popup is open, these keys work. Arrow keys and vi-style `h`/`
 | `Ctrl + Shift + T` | Go to date |
 | `Ctrl + Alt + R` | Refresh events |
 | `Ctrl + Q` | Quit Litsycal |
+
+Pinning is the one shortcut that only works in one direction: pressing `P` again does **not** unpin. A pinned calendar deliberately doesn't hold keyboard focus — that's the whole point, so the rest of your desktop stays usable while it stays visible — which means no key in this table reaches it once it's pinned. To unpin, click the pin button again, or click the panel button (or press the [global shortcut](#global-shortcut), if you've set one), which unpins and reopens the popup.
 
 Quick-add recognizes weekday names in your system's own locale automatically (no translation needed for those), but the fixed keywords — "today", "tomorrow", "next", and the word for "at" — currently only match their English form until a translation adds the local equivalent.
 
