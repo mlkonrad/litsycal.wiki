@@ -23,7 +23,7 @@ Try toggling **Preferences → Panel Icon** options off and back on, or a Shell 
 
 ### An event shows "Originally scheduled in <zone>" — what does that mean?
 
-Litsycal converts every event's time to your system's local timezone automatically, so the time shown in the calendar always matches your own clock. That note appears when an event's own timezone (e.g. a calendar invite from someone in another region) is different from yours, so you know the conversion happened rather than assuming the event was already scheduled in your zone.
+Litsycal converts every event's time to your system's local timezone automatically, so the time shown in the calendar always matches your own clock. That note appears when an event's own timezone (e.g. a calendar invite from someone in another region) is different from yours, so you know the conversion happened rather than assuming the event was already scheduled in your zone. Events stored in plain UTC, as many online calendars and ICS feeds store every event, don't get the note, since UTC there says nothing about where the event was planned.
 
 ### "Detect my location" in Preferences isn't finding my timezone
 
