@@ -29,6 +29,28 @@ Litsycal converts every event's time to your system's local timezone automatical
 
 It uses GNOME's own location service (GeoClue2), gated by **Settings → Privacy → Location Services** — turn that on and try again. You can always skip detection and pick your home timezone manually from the same list instead.
 
+### I clicked "Quit Litsycal" and it's gone
+
+**Quit Litsycal** turns the extension off. Turn it back on in the **Extensions** app, or run:
+
+```bash
+gnome-extensions enable litsycal@mlkonrad.github.com
+```
+
+### I can't see the panel icon
+
+Check whether **Preferences → Appearance → Hide icon** is on. While it's hidden you can still open the calendar with the global shortcut from **Preferences → General → Keyboard Shortcut**, if you've set one.
+
+### Keyboard shortcuts stopped working
+
+Is the calendar pinned? A pinned calendar doesn't take keyboard focus, so shortcuts don't reach it. Click the pin button or the panel icon to unpin it. See [Keeping the calendar open](Navigating-the-Calendar#keeping-the-calendar-open-pinning).
+
+### A meeting has no join button
+
+The join button on an agenda row only shows from 15 minutes before the meeting until it ends. The **Join meeting** link in the event's details is always there.
+
+Litsycal looks for a Google Meet, Zoom, Microsoft Teams or similar link in the event's location, notes, or URL. If the meeting link is somewhere else (for example only in an attachment), there's nothing for it to find.
+
 ### Where do I report a bug or request a feature?
 
 Open an issue on the [GitHub repository](https://github.com/mlkonrad/litsycal/issues).

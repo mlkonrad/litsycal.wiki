@@ -34,6 +34,10 @@ Litsycal isn't yet on extensions.gnome.org, so for now it's installed manually f
 - GNOME Shell 48, 49, or 50.
 - To see events in the calendar, add at least one calendar through **GNOME Calendar** or an online account in **Settings → Online Accounts**. Litsycal reads from the same calendar backend (Evolution Data Server) that those use.
 
+## Next steps
+
+See **[Getting Started](Getting-Started)** for a tour of the calendar.
+
 ## Updating
 
 Pull the latest changes into your clone, then repeat steps 2–4 above. If only `.js`/`.css` files changed (no `schemas/*.xml` changes), you can skip the schema-compile step.

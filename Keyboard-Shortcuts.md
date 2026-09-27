@@ -39,7 +39,7 @@ Clicking an event in the agenda opens a small read-only popover with its details
 | Key | Action |
 | --- | --- |
 | `Esc` | Close the popover |
-| `Backspace` / `Delete` | Delete the event (repeating events ask you to confirm first, same as the edit dialog's own Delete button) |
+| `Backspace` / `Delete` | Delete the event (asks you to confirm first; for a repeating event, whether to delete just this one or all of them) |
 
 Clicking anywhere outside the popover closes it; clicking a different event closes this one and opens that event's popover in the same click. Editing an event is one step further away now — right-click the event and choose **Edit…**.
 
